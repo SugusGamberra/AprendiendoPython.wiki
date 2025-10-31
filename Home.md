@@ -21,17 +21,17 @@ Aquí encontrarás un curso de **Fundamentos de la programación en Python** exp
 
 | 📁 Carpeta | 📝 Contenido | 📊 Estado |
 | :--- | :--- | :--- |
-| [`0. Fundamentos de la programación en Python`](./0.%20Fundamentos%20de%20programación%20en%20Python/) | Conceptos base: variables, operadores y control de flujo | ⏳ En progreso constante |
-| [`1. Hola Mundo`](./1.%20HolaMundo/) | Primer script y uso básico de `print()` | ✅ |
-| [`2. CalculadoraAreaTriangulo`](./2.%20CalculadoraAreaTriangulo/) | Ejercicio práctico con entrada de datos y operadores | ✅ |
-| [`3. EjemploInterpreteRenombrarArchivos`](./3.%20EjemploInterpreteRenombrarArchivos/) | Uso de funciones, entrada/salida y manipulación de archivos | ✅ |
-| [`4. Paradigma Funcional`](./4.%20Paradigma%20Funcional/) | Introducción a funciones puras y programación funcional | ✅ |
+| `0. Fundamentos de la programación en Python` | Conceptos base: variables, operadores y control de flujo | ⏳ En progreso constante |
+| `1. Hola Mundo` | Primer script y uso básico de `print()` | ✅ |
+| `2. CalculadoraAreaTriangulo` | Ejercicio práctico con entrada de datos y operadores | ✅ |
+| `3. EjemploInterpreteRenombrarArchivos` | Uso de funciones, entrada/salida y manipulación de archivos | ✅ |
+| `4. Paradigma Funcional` | Introducción a funciones puras y programación funcional | ✅ |
 
 ---
 
 ## 🚀 Empieza por aquí
 
-👉 Comienza en: [0. Fundamentos de la programación en Python](./0.%20Fundamentos%20de%20la%20programacion%20en%20Python/)
+👉 Comienza en: 0. Fundamentos de la programación en Python
 
 > 💡 Ahí tienes la base teórica y práctica para entender cómo funciona Python desde cero 💪
 
